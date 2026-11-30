@@ -23,11 +23,15 @@ src/
 │  ├─ App.tsx              # 根组件（全局 Provider 挂载点）
 │  └─ router.tsx           # 路由表
 ├─ routes/                 # 业务模块
-│  └─ posts/
-│     ├─ route.ts          # loader / action
-│     ├─ list.tsx          # 文章列表页
-│     ├─ detail.tsx        # 文章详情页
-│     └─ components/       # 模块内组件
+│  ├─ posts/
+│  │  ├─ route.ts          # loader / action
+│  │  ├─ list.tsx          # 文章列表页
+│  │  ├─ detail.tsx        # 文章详情页
+│  │  └─ components/       # 模块内组件
+│  └─ tictactoe/
+│     ├─ game.tsx          # 井字棋页面（Zustand 示例）
+│     └─ components/       # 模块内组件（Board / Square）
+├─ stores/                 # Zustand 状态（跨模块共享）
 ├─ api/                    # 数据访问层（接真实后端时只改这里）
 ├─ mocks/                  # 内存假后端（本地开发数据源）
 ├─ types/                  # 跨模块共享类型
