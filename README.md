@@ -28,9 +28,12 @@ src/
 │  │  ├─ list.tsx          # 文章列表页
 │  │  ├─ detail.tsx        # 文章详情页
 │  │  └─ components/       # 模块内组件
-│  └─ tictactoe/
-│     ├─ game.tsx          # 井字棋页面（Zustand 示例）
-│     └─ components/       # 模块内组件（Board / Square）
+│  ├─ tictactoe/
+│  │  ├─ game.tsx          # 井字棋页面（Zustand 示例）
+│  │  └─ components/       # 模块内组件（Board / Square）
+│  └─ zustand-middleware/
+│     ├─ middlewares.tsx   # 中间件演示页（Zustand 中间件示例）
+│     └─ components/       # 模块内组件（DemoSection）
 ├─ stores/                 # Zustand 状态（跨模块共享）
 ├─ api/                    # 数据访问层（接真实后端时只改这里）
 ├─ mocks/                  # 内存假后端（本地开发数据源）
